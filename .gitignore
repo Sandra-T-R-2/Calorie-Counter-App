@@ -1,0 +1,12 @@
+# Ignore the virtual environment folder
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore the file with secret API keys
+.env
+
+# Ignore temporary files created by the app
+temp_*
